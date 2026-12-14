@@ -56,7 +56,7 @@ def agregar_album():
         print("Error, copias no validos")
 
 
-
+    print("Album agregado")
     ingreso= {
         "Codigo": codigo,
         "Titulo": titulo,
@@ -70,16 +70,21 @@ def agregar_album():
         }
     albumes.append(ingreso)
     
-    return albumes
+    return albumes,precio
 
 
 def busqueda_album_precio():
     print("Ingreso a busqueda rango precio")
+
     precio_min = int(input("Ingrese el precio min: "))
     precio_max = int(input("Ingrese el precio max: "))
-    
+ 
 
-   
+def eliminar_album():
+    
+    ingreso.remove
+    return ingreso
+    
     
 while True:
     
@@ -90,14 +95,14 @@ while True:
         if opcion == 1:
             print("En proceso....")
         elif opcion == 2:
-            print(albumes)
+            busqueda_album_precio()
         elif opcion == 3:
-            print("En proceso")
+            print(albumes)
         elif opcion == 4:
             agregar_album()
             
         elif opcion == 5:
-            print("En proceso....")
+            eliminar_album()
         elif opcion == 6:
             print("Programa finalizado")
             break
